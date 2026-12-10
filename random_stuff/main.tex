@@ -1,0 +1,56 @@
+\documentclass[journal, onecolumn, final, letterpaper, 11pt]{IEEEtran}
+\usepackage{setspace}
+
+\usepackage{cite}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{svg}
+\usepackage{epstopdf}
+\usepackage{float}
+\usepackage{cmap}
+\usepackage{wrapfig}
+\usepackage[font=footnotesize, center]{caption}
+
+\font\myfont=cmr12 at 18pt
+
+\begin{spacing}{1.0}
+\title{\myfont{\textmd{Notetaker / Random Stuff}}}
+\normalsize
+\end{spacing}
+
+\begin{document}
+\maketitle
+ 
+\doublespacing
+
+\vspace{-0.85cm}
+\begin{spacing}{1.4}
+\noindent \textbf{{\small Abstract}} -- \small{Hallo.}
+\end{spacing}
+
+\vspace{-0.15cm}
+
+\section{Notetaker}
+
+Here are some equations... 
+
+\begin{equation}
+\begin{split}
+V_1 &= \sqrt{\frac{\alpha \cdot \gamma \cdot (\gamma^2 + 4X^2)}{(\gamma^2 + 4kX^2)(1+k)}} \\
+V_2 &= \sqrt{\frac{\alpha \cdot \gamma \cdot (\gamma^2 + 4k^2X^2)}{(\gamma^2 + 4kX^2)(1+k)}} \\
+k &\equiv \frac{X+X_r}{X-X_r} \\
+\alpha &\equiv \frac{1}{k_{rec}} P_{out} \\
+\gamma &\equiv R_r(k+1) - \sqrt{R_r^2(k+1)^2-4kX^2}
+\end{split}
+\end{equation}
+
+
+\newpage
+
+\footnotesize
+\begin{spacing}{1.0}
+\bibliographystyle{ieeetr}
+\bibliography{refs}
+\end{spacing}
+
+\end{document}

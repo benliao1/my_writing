@@ -1,0 +1,46 @@
+\begin{thebibliography}{1}
+
+\bibitem{2025_Etta_APEC}
+D.~Etta, M.~A. Dominguez, S.~Maji, S.~S. Rashid, and K.~K. Afridi, ``A 10.4-kw
+  high-power-transfer-density multi-mhz capacitive wireless power transfer
+  system for ev charging utilizing stacked-inverter stacked-rectifier
+  architecture,'' in {\em 2025 IEEE Applied Power Electronics Conference and
+  Exposition (APEC)}, pp.~1640--1645, 2025.
+
+\bibitem{2019_Sinha_Journal}
+S.~Sinha, A.~Kumar, B.~Regensburger, and K.~K. Afridi, ``Active variable
+  reactance rectifier—a new approach to compensating for coupling variations
+  in wireless power transfer systems,'' {\em IEEE Journal of Emerging and
+  Selected Topics in Power Electronics}, vol.~8, no.~3, pp.~2022--2040, 2020.
+
+\bibitem{2025_Liao_COMPEL}
+B.~Liao, S.~Lin, D.~Etta, and K.~K. Afridi, ``A full state feedback controller
+  for dynamic capacitive wireless power transfer systems,'' in {\em 2025 IEEE
+  26th Workshop on Control and Modeling for Power Electronics (COMPEL)},
+  pp.~1--6, 2025.
+
+\bibitem{2026_Liao_APEC}
+B.~Liao, D.~Etta, and K.~K. Afridi, ``A scalable dynamic capacitive wireless
+  power transfer system architecture,'' in {\em 2026 IEEE Applied Power
+  Electronics Conference and Exposition (APEC)}, pp.~1410--1415, 2026.
+
+\bibitem{2026_Bhat_APEC}
+A.~M. Bhat, A.~Dixit, and S.~Sinha, ``A 6.78-mhz kw-level 15-cm air-gap
+  misalignment-tolerant capacitive wireless power transfer system for ev
+  charging employing roadway-vehicle dc-dc converters,'' in {\em 2026 IEEE
+  Applied Power Electronics Conference and Exposition (APEC)}, pp.~1404--1409,
+  2026.
+
+\bibitem{2010_Mayo_CONIELECOMP}
+J.~C. Mayo-Maldonado, J.~C. Rosas-Caro, R.~Salas-Cabrera,
+  A.~González-Rodriguez, O.~F. Ruíz-Martínez, R.~Castillo-Gutiérrez, J.~R.
+  Castillo-Ibarra, and H.~Cisneros-Villegas, ``State space modeling and control
+  of the dc-dc multilevel boost converter,'' in {\em 2010 20th International
+  Conference on Electronics Communications and Computers (CONIELECOMP)},
+  pp.~232--236, 2010.
+
+\bibitem{2007_Williams}
+R.~Williams and D.~Lawrence, {\em Linear State-Space Control Systems}.
+\newblock Wiley, 2007.
+
+\end{thebibliography}

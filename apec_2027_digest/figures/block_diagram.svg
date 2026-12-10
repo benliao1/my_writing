@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="195mm"
+   height="101mm"
+   viewBox="0 0 195 101"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible"
+       id="marker22"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:round"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         id="path22" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker22-3"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:round"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         id="path22-6" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker22-9"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:round"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         id="path22-2" />
+    </marker>
+  </defs>
+  <g
+     id="layer1">
+    <g
+       id="g3"
+       transform="matrix(1.0021305,0,0,1.0021305,-26.692943,-50.048703)">
+      <circle
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         id="path8"
+         cx="56.505428"
+         cy="67.280533"
+         r="5.8864121" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.776907;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 52.117676,66.854237 c 3.213947,0 3.213947,0 3.213947,0"
+         id="path12" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.776907;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 53.781946,68.528925 c 0,-3.213947 0,-3.213947 0,-3.213947"
+         id="path12-0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.776907;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 54.830459,69.992713 c 3.213947,0 3.213947,0 3.213947,0"
+         id="path12-1" />
+    </g>
+    <g
+       id="g4"
+       transform="matrix(1.0021305,0,0,1.0021305,-30.493419,-99.518188)"
+       style="stroke-width:0.5;stroke-dasharray:none">
+      <rect
+         style="fill:#ffffbe;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         id="rect21"
+         width="28.899305"
+         height="21.729914"
+         x="78.512299"
+         y="107.67155"
+         ry="1.0033606" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Bold';font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffbe;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         x="92.946022"
+         y="115.77692"
+         id="text53-3-8-8-3-7"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.5;stroke-dasharray:none"
+           x="92.946022"
+           y="115.77692"
+           id="tspan4-1">AVR </tspan><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.5;stroke-dasharray:none"
+           x="92.946022"
+           y="125.03733"
+           id="tspan1">Rectifier</tspan></text>
+    </g>
+    <g
+       id="g2-96"
+       transform="matrix(1.0021305,0,0,1.0021305,-6.1709798,-51.810664)">
+      <rect
+         style="display:inline;fill:#dfdfdf;fill-opacity:1;stroke:#000000;stroke-width:0.499935;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         id="rect53-6-7-7"
+         width="14.174465"
+         height="17.027161"
+         x="117.813"
+         y="87.132973"
+         ry="0.81443179" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Bold';font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffbe;fill-opacity:1;stroke:#000000;stroke-width:0.600001;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         x="123.72755"
+         y="99.12133"
+         id="text53-3-8-0"><tspan
+           id="tspan53-4-8-6"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.46667px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.6"
+           x="123.72755"
+           y="99.12133">∫</tspan></text>
+    </g>
+    <g
+       id="g3-4-3"
+       transform="matrix(1.0021305,0,0,-1.0021305,40.407192,133.93366)">
+      <circle
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         id="path8-1-4"
+         cx="56.505428"
+         cy="67.280533"
+         r="5.8864121" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.776907;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 52.117676,66.854237 c 3.213947,0 3.213947,0 3.213947,0"
+         id="path12-4-4" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.776907;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 53.781946,68.528925 c 0,-3.213947 0,-3.213947 0,-3.213947"
+         id="path12-0-2-4" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.776907;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 54.643768,63.551876 c 3.213947,0 3.213947,0 3.213947,0"
+         id="path12-1-3-0" />
+    </g>
+    <g
+       id="g8"
+       transform="matrix(-0.84076055,0,0,-0.84076055,197.97139,208.31518)">
+      <path
+         style="fill:#dfdfdf;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 78.448957,166.15833 23.944793,-13.36146 v 27.38437 z"
+         id="path7" />
+      <text
+         xml:space="preserve"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#d1ffbe;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         x="-95.354256"
+         y="-164.42216"
+         id="text7"
+         transform="scale(-1)"><tspan
+           id="tspan7"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.5"
+           x="-95.354256"
+           y="-164.42216">K</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#d1ffbe;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         x="-91.049217"
+         y="-163.30183"
+         id="text7-3"
+         transform="scale(-1)"><tspan
+           id="tspan7-4"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.7135px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.5"
+           x="-91.049217"
+           y="-163.30183">p</tspan></text>
+    </g>
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.501064;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker22)"
+       d="m 14.371344,17.17868 c 9.346432,0 9.346432,0 9.346432,0"
+       id="path20" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.501065;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker22)"
+       d="m 36.298816,17.362925 c 11.86299,0 11.86299,0 11.86299,0"
+       id="path20-0" />
+    <g
+       id="g6"
+       transform="matrix(1.0021305,0,0,1.0021305,-33.388976,-1.6800341)">
+      <text
+         xml:space="preserve"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none"
+         x="121.22823"
+         y="17.008348"
+         id="text5"><tspan
+           id="tspan5"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.5"
+           x="121.22823"
+           y="17.008348">x</tspan></text>
+      <g
+         id="g5">
+        <path
+           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+           d="m 119.54966,11.786586 h 3.26236"
+           id="path1" />
+        <path
+           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+           d="m 122.47292,10.979766 0.6782,0.771741 -0.6782,0.876978"
+           id="path4" />
+      </g>
+    </g>
+    <g
+       id="g14"
+       transform="matrix(1.0021305,0,0,1.0021305,-0.79210172,0.19164977)">
+      <text
+         xml:space="preserve"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.445284;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none"
+         x="108.35719"
+         y="68.640404"
+         id="text5-7"
+         transform="matrix(1.0001778,0,0,0.80680502,-65.896741,-40.021476)"><tspan
+           id="tspan5-4"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.445284;stroke-dasharray:none"
+           x="108.35719"
+           y="68.640404">u</tspan></text>
+      <g
+         id="g5-5-5"
+         transform="translate(-78.553834,-1.1680927)">
+        <path
+           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+           d="m 119.54966,11.786586 h 3.26236"
+           id="path1-5-8" />
+        <path
+           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+           d="m 122.47292,10.979766 0.6782,0.771741 -0.6782,0.876978"
+           id="path4-0-2" />
+      </g>
+    </g>
+    <g
+       id="g13"
+       transform="matrix(1.0021305,0,0,1.0021305,-18.414957,-28.654462)">
+      <rect
+         style="display:inline;fill:#d7fbfe;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         id="rect53-6-7-8-3-3-1"
+         width="8.5639362"
+         height="10.159918"
+         x="23.924234"
+         y="40.196114"
+         ry="0.48596242" />
+      <g
+         id="g15"
+         transform="translate(19.182291,29.368749)">
+        <text
+           xml:space="preserve"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffbe;fill-opacity:1;stroke:#000000;stroke-width:0.600001;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+           x="6.8169026"
+           y="17.857506"
+           id="text53-3-8-0-3-3"><tspan
+             id="tspan53-4-8-6-4-9"
+             style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.6"
+             x="6.8169026"
+             y="17.857506">D</tspan></text>
+      </g>
+    </g>
+    <rect
+       style="display:inline;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.501065;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+       id="rect53-6-7-8-3-3-5"
+       width="38.77528"
+       height="35.547775"
+       x="151.79305"
+       y="3.7898347"
+       ry="1.7002975" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.94941px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.501064;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none"
+       x="161.81885"
+       y="8.5808725"
+       id="text17"><tspan
+         id="tspan17"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.94941px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.501065"
+         x="161.81885"
+         y="8.5808725">Legend</tspan></text>
+    <g
+       id="g13-7"
+       transform="matrix(1.0021305,0,0,1.0021305,131.59481,-29.04451)"
+       style="stroke-width:0.3;stroke-dasharray:none">
+      <rect
+         style="display:inline;fill:#d7fbfe;fill-opacity:1;stroke:#000000;stroke-width:0.3;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         id="rect53-6-7-8-3-3-1-4"
+         width="8.630373"
+         height="7.5805211"
+         x="23.229557"
+         y="40.162895"
+         ry="0.36258644" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.94941px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.501064;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none"
+       x="176.72009"
+       y="16.650084"
+       id="text17-0"><tspan
+         id="tspan17-1"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.94941px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.501065"
+         x="176.72009"
+         y="16.650084">Reference</tspan></text>
+    <rect
+       style="display:inline;fill:#dfdfdf;fill-opacity:1;stroke:#000000;stroke-width:0.300639;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+       id="rect53-6-7-8-4"
+       width="8.4940672"
+       height="7.4339018"
+       x="155.02026"
+       y="20.903732"
+       ry="0.35557345" />
+    <rect
+       style="display:inline;fill:#ffffbe;fill-opacity:1;stroke:#000000;stroke-width:0.300639;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+       id="rect53-6-7-8-4-3"
+       width="8.4940672"
+       height="7.4339018"
+       x="155.15286"
+       y="30.175802"
+       ry="0.35557345" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.94941px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.501064;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none"
+       x="175.96902"
+       y="26.535442"
+       id="text17-0-3"><tspan
+         id="tspan17-1-7"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.94941px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.501065"
+         x="175.96902"
+         y="26.535442">Function</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.94941px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.501064;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none"
+       x="173.57872"
+       y="36.083153"
+       id="text17-0-3-7"><tspan
+         id="tspan17-1-7-0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.94941px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.501065"
+         x="173.57872"
+         y="36.083153">Circuit</tspan></text>
+    <g
+       id="g3-7"
+       transform="matrix(1.0021305,0,0,1.0021305,61.517554,47.750662)">
+      <rect
+         style="display:inline;fill:#d7fbfe;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         id="rect53-6-7-8-3-3-1-3-0"
+         width="10.947781"
+         height="10.096366"
+         x="16.752089"
+         y="31.568754"
+         ry="0.48292264" />
+      <text
+         xml:space="preserve"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffbe;fill-opacity:1;stroke:#000000;stroke-width:0.600001;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         x="17.967234"
+         y="37.916168"
+         id="text53-3-8-0-3-12"><tspan
+           id="tspan53-4-8-6-4-98"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.6"
+           x="17.967234"
+           y="37.916168">P</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffbe;fill-opacity:1;stroke:#000000;stroke-width:0.600001;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         x="20.044733"
+         y="39.613911"
+         id="text53-3-8-0-3-12-5"><tspan
+           id="tspan53-4-8-6-4-98-2"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.6"
+           x="20.044733"
+           y="39.613911">out</tspan></text>
+    </g>
+    <g
+       id="g20"
+       transform="matrix(1.0021305,0,0,1.0021305,-86.019807,15.896159)">
+      <rect
+         style="display:inline;fill:#dfdfdf;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         id="rect53-6-7-8-3"
+         width="24.047604"
+         height="16.912334"
+         x="144.24947"
+         y="42.384895"
+         ry="0.80893952" />
+      <g
+         id="g19-4"
+         transform="translate(41.494394,-22.553593)">
+        <g
+           id="g18-2"
+           transform="translate(-4.4979165,-25.697655)">
+          <text
+             xml:space="preserve"
+             style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.705556;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+             x="112.54505"
+             y="99.681419"
+             id="text45-0-9"><tspan
+               id="tspan45-6-3"
+               style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.705556"
+               x="112.54505"
+               y="99.681419">out</tspan></text>
+          <text
+             xml:space="preserve"
+             style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffbe;fill-opacity:1;stroke:#000000;stroke-width:0.600001;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+             x="110.1636"
+             y="97.232994"
+             id="text53-3-8-8-0"><tspan
+               id="tspan53-4-8-0-8"
+               style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.6"
+               x="110.1636"
+               y="97.232994">p    ( x )</tspan></text>
+        </g>
+        <g
+           id="g5-1-2"
+           transform="translate(-0.61597983,55.87067)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+             d="m 119.54966,11.786586 h 3.26236"
+             id="path1-3-5" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+             d="m 122.47292,10.979766 0.6782,0.771741 -0.6782,0.876978"
+             id="path4-05-4" />
+        </g>
+      </g>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none"
+         x="156.29099"
+         y="56.839329"
+         id="text17-0-1-1"><tspan
+           id="tspan17-1-5-8"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.5"
+           x="156.29099"
+           y="56.839329">(Eqn. 1a)</tspan></text>
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.519857;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker22)"
+       d="m 89.71638,84.174168 h 7.296049 V 72.972319"
+       id="path23" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.507565;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker22)"
+       d="m 82.71801,66.765097 h 7.863889"
+       id="path24" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.507565;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker22-3)"
+       d="m 103.42869,66.69935 h 7.86389"
+       id="path24-3" />
+    <g
+       id="g35"
+       transform="translate(-2.245064,0.09354433)">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.501064;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 37.504706,87.941825 c 1.524601,-1.32573 1.524601,-1.32573 1.524601,-1.32573 l 1.590883,1.45831"
+         id="path18-2" />
+      <text
+         xml:space="preserve"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.62184px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.400852;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none"
+         x="34.811687"
+         y="103.27036"
+         id="text5-7-6"
+         transform="scale(1.1134079,0.89814343)"><tspan
+           id="tspan5-4-7"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.62184px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.400852;stroke-dasharray:none"
+           x="34.811687"
+           y="103.27036">u</tspan></text>
+    </g>
+    <g
+       id="g8-7"
+       transform="matrix(-0.84076055,0,0,-0.84076055,220.87243,184.76298)">
+      <path
+         style="fill:#dfdfdf;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 78.448957,166.15833 23.944793,-13.36146 v 27.38437 z"
+         id="path7-4" />
+      <text
+         xml:space="preserve"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#d1ffbe;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         x="-95.354256"
+         y="-164.42216"
+         id="text7-2"
+         transform="scale(-1)"><tspan
+           id="tspan7-7"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.5"
+           x="-95.354256"
+           y="-164.42216">K</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#d1ffbe;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         x="-91.049217"
+         y="-163.30183"
+         id="text7-3-7"
+         transform="scale(-1)"><tspan
+           id="tspan7-4-9"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.7135px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.5"
+           x="-91.049217"
+           y="-163.30183">i</tspan></text>
+    </g>
+    <g
+       id="g3-4-3-6"
+       transform="matrix(1.0021305,0,0,-1.0021305,108.91405,135.86279)">
+      <circle
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         id="path8-1-4-5"
+         cx="58.023548"
+         cy="67.346535"
+         r="5.8864121" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.776907;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 53.635796,66.920242 c 3.213947,0 3.213947,0 3.213947,0"
+         id="path12-4-4-0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.776907;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 55.300066,68.59493 c 0,-3.213947 0,-3.213947 0,-3.213947"
+         id="path12-0-2-4-2" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.776907;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 56.505886,70.647859 c 3.213947,0 3.213947,0 3.213947,0"
+         id="path12-4-4-0-0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.776907;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+         d="m 58.170156,72.322547 c 0,-3.213947 0,-3.213947 0,-3.213947"
+         id="path12-0-2-4-2-0" />
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.501;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker22-9)"
+       d="M 106.15059,66.732432 V 43.907617 h 5.42557"
+       id="path2" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.500999;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker22-9)"
+       d="m 126.20625,43.755466 h 8.20208"
+       id="path3" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.500999;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker22-9)"
+       d="m 132.0156,68.60332 h 28.95197"
+       id="path5" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.500999;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker22-9)"
+       d="m 154.98073,45.076922 h 11.88013 v 17.212156"
+       id="path6" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.500999;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker22-9)"
+       d="M 77.267617,18.521778 H 95.415218 V 42.656214 H 48.36242 v 24.789249 h 9.915699"
+       id="path9" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.501;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker22-9)"
+       d="m 173.18954,68.473972 h 9.03516 V 95.039193 H 29.662406 v -71.55773"
+       id="path10" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.4;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1"
+       id="rect10"
+       width="192.61462"
+       height="98.422958"
+       x="1.1916454"
+       y="1.3239371" />
+  </g>
+</svg>

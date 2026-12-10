@@ -1,0 +1,190 @@
+\documentclass[journal, onecolumn, final, letterpaper, 11pt]{IEEEtran}
+\usepackage{setspace}
+
+\usepackage{cite}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{svg}
+\usepackage{epstopdf}
+\usepackage{float}
+\usepackage{cmap}
+\usepackage{wrapfig}
+\usepackage[font=footnotesize, center]{caption}
+
+\font\myfont=cmr12 at 18pt
+
+\begin{spacing}{1.0}
+\title{\myfont{\textmd{A Dynamic Capacitive Wireless Power Transfer System Utilizing A Single DC-DC Converter}}}
+\normalsize
+\end{spacing}
+
+\begin{document}
+\maketitle
+ 
+\doublespacing
+
+\vspace{-0.85cm}
+\begin{spacing}{1.4}
+\noindent \textbf{{\small Abstract}} -- \small{This digest presents a method to operate and control dynamic capacitive wireless power transfer (WPT) systems utilizing only one dc-dc converter in an active variable reactance (AVR) rectifier. The AVR rectifier enables continuous compensation, allowing the WPT system to maintain high-efficiency power transfer at a fixed frequency by appropriately distributing power between its two branches. Under certain combinations of system parameters, only one branch of the AVR rectifier needs to be actively controlled in order to achieve continuous compensation. This allows a great simplification of system modeling and control compared to previous work. To validate the proposed approach, a 6.78 MHz 12-kW dynamic capacitive WPT system is built. Three 4-kW full-bridge inverters and three half-bridge rectifiers per AVR branch are paralleled to achieve this power level. It is shown that full, continuous compensation is possible while only operating one of the AVR branch converters in both simulations and experiments on the hardware prototype.}
+\end{spacing}
+
+\vspace{-0.15cm}
+
+\section{Introduction}
+
+Wireless power transfer (WPT) is becoming increasingly important and has the potential to accelerate the widespread adoption of electric vehicles (EVs), especially amongst vehicles that routinely travel along fixed routes such as buses and warehouse forklifts. Capacitive WPT systems can be lighter, cheaper, and smaller than comparable inductive WPT systems due to the absence of ferrite cores. The ability of capacitive WPT systems to transfer high power at high efficiency has been demonstrated, thus proving the viability of this technology \cite{2025_Etta_APEC}.
+
+One main challenge of WPT systems is the extreme sensitivity to the value of the coupling capacitance or mutual inductance between the receiver and the transmitter. The recently proposed active variable reactance (AVR) rectifier addresses these challenges and efficiently provides variable compensation in high-frequency WPT systems \cite{2019_Sinha_Journal}. Additionally, a novel time-domain solution for the control of the AVR rectifier has been proposed in \cite{2025_Liao_COMPEL} and demonstrated on hardware at low power. This approach allows an AVR-equipped capacitive WPT system to dynamically compensate for changes in the coupling capacitance. A power-scalable version of this topology and control technique was proposed and validated in \cite{2026_Liao_APEC}.
+
+Dynamically compensating for changes in coupling capacitance remains challenging. The state-space approach proposed in \cite{2025_Liao_COMPEL} is mathematically complex and sensitive to system parameters. The approach proposed in \cite{2026_Bhat_APEC} places one dc-dc converter on the roadway-side and another on the vehicle-side, loosening some design restrictions but introducing a practical difficulty of communication between the roadway and the vehicle. An even simpler, effective solution to the challenge of dynamic coupling capacitance compensation is desired.
+
+In this digest, a method of operating the system proposed in \cite{2026_Liao_APEC} with only one dc-dc converter is presented. A simple PI controller for automatically compensating for variations in coupling capacitance is proposed. Finally, the proposed method of operation and controller are validated first in simulation, then on a prototype 6.78 MHz, 12-kW dynamic capacitive WPT hardware system.
+
+\begin{figure*}[!ht]
+	\centering
+	\includegraphics[width=\textwidth]{figures/wpt_with_avr_full_schematic_eps.eps}
+	\caption{Dynamic capacitive wireless power transfer system with active variable reactance rectifier schematic.}
+	\label{fig:original_full_schematic}
+	
+	\vspace{-0.5cm}
+\end{figure*}
+
+\section{Dynamic Capacitive Wireless Power Transfer System with an AVR Rectifier}
+\label{sec:system}
+
+Figure \ref{fig:original_full_schematic} presents the practical circuit schematic of the dynamic capacitive WPT system with the AVR rectifier. A DC input bus is connected to a full-bridge inverter. $C_s$ is the coupling capacitance between the roadway-side and vehicle-side coupling plates. The L-section matching network ($L_{pri}$, $C_{pri}$, $L_{sec}$, $C_{sec}$) surrounding $C_s$ is designed to provide a voltage gain to minimize displacement current through the air gap while compensating the reactance of $C_s$ such that the loading on the inverter is near-resistive, allowing the inverter to achieve soft-switching.
+
+The AVR rectifier has two branches: a top branch containing a boost converter attached to an inductive reactance $+jX$ through a half-bridge rectifier, and a bottom branch containing a buck converter attached to a capacitive reactance $-jX$ through a half-bridge rectifier. By independently varying the amount of power processed in each branch, the AVR rectifier can maintain the desired constant output power ($P_{out})$ while compensating for coupling variations by modulating the impedance seen at the input of the AVR rectifier ($z_r$). Throughout this digest, the following notation is used: $p_{out}$ is the time-varying measured variable, $P_{out}$ is the constant nominal DC value, and $\hat{p}_{out}$ is the small-signal variable. They are related as $p_{out}(t) \equiv P_{out} + \hat{p}_{out}(t)$. 
+
+Equations \ref{eqn:pout}-\ref{eqn:zsec} give $p_{out}$, $z_r$, and $z_s$ as a function of the large-signal circuit states as labeled in Fig. \ref{fig:original_full_schematic}:
+
+\footnotesize
+\vspace{-0.8cm}
+\begin{subequations}\label{eqn:pout_zin}
+	\begin{align}
+		p_{out} &= p_1 + p_2 = v_1 i_{L1} + v_{out} i_{L2} \label{eqn:pout} \\
+		z_r &= \operatorname{Re}(z_r) + j\cdot\operatorname{Im}(z_r) = r_r + jx_r = \frac{k_{rec}^2 v_1^2 v_2^2 + v_1v_{out}i_{L1}i_{L2}X^2}{k_{rec}(v_1v_2^2i_{L1} + v_{out}v_1^2i_{L2})} + jX\frac{v_1 i_{L1}v_2^2 - v_{out} i_{L2}v_1^2}{v_1 i_{L1}v_2^2 + v_{out} i_{L2}v_1^2} \label{eqn:zin} \\
+		z_s &=  \operatorname{Re}(z_s) + j\cdot\operatorname{Im}(z_s) = r_s + jx_s = \frac{r_r}{(1-\omega_s C_{sec} x_r)^2 + (\omega_s C_{sec}r_r)^2} + j\Bigl[\omega_s L_{sec} + \frac{x_r - \omega_s C_{sec} (r_r^2 + x_r^2)}{(1-\omega_s C_{sec} x_r)^2 + (\omega_s C_{sec}r_r)^2}\Bigr] \label{eqn:zsec}
+	\end{align}
+\end{subequations}
+\normalsize
+
+\vspace{-0.2cm}
+
+$k_{rec}$ is a gain associated with the half-bridge rectifiers under sinusoidal approximation, $X$ is the differential reactance $\pm jX$ attached to the two branches, and $\omega_s$ is the inverter switching frequency in rad/s. When the coupling capacitance $C_s$ changes by an amount $\Delta C_s$, Eqns. \ref{eqn:pout}-\ref{eqn:zsec} are utilized to adjust the operation of the AVR rectifier such that the real part of the impedance looking into the secondary $Z_s$ is held constant at its nominal value $r_s = R_s$. This also guarantees $p_{out} = P_{out}$, as well as resistive loading on the inverter.
+
+\section{Single DC-DC Converter Operation}
+\label{sec:single_operation}
+
+This section motivates and presents a novel operation mode of the capacitive WPT system described in Section \ref{sec:system}. A methodology for designing the AVR-equipped capacitive WPT system is presented in \cite{2019_Sinha_Journal}. By declaring the desired system efficiency $\eta_{des}$, output power $P_{out}$, input voltage $V_{in}$, and output voltage $V_{out}$, as well as the given coupling capacitance $C_s$ and matching network inductor quality factor $Q_L$, the method describes how to select the differential reactance $X$ and the matching network gain $G$. The matching network element values $L_{pri}$, $L_{sec}$, $C_{pri}$, and $C_{sec}$ can then be computed. $X$ and $G$ can be expressed in terms of Eqns. \ref{eqn:gmin1}-\ref{eqn:x} \cite{2019_Sinha_Journal}.
+
+\footnotesize
+\vspace{-0.6cm}
+\begin{subequations}\label{eqn:x_g}
+	\begin{align}
+		G &< G_{min,1} = \frac{1}{\sqrt{2}}\frac{k_{inv}}{\sqrt{k_{rec}}}\frac{V_{in}}{V_{out}} \label{eqn:gmin1} \\
+		G &< G_{min,2} = \frac{k_{inv}^2V_{in}^2}{2X_sP_{out}}\Big(1+\frac{Q_L^2}{4}(1-\eta_{des})^2\Big) \label{eqn:gmin2} \\
+		X &= \frac{V_{out}}{V_{out}}\sqrt{\frac{2k_{inv}^2k_{rec}V_{in}^2}{G^2} - 4k_{rec}^2V_{out}^2} \label{eqn:x}
+	\end{align}
+\end{subequations}
+\normalsize
+
+Then, \cite{2019_Sinha_Journal} derives equations for the required branch input voltages $V_1$ and $V_2$ to compensate for a given change in the coupling reactance $\Delta X_s$. Figure \ref{fig:v1_v2_typical} shows how $V_1$ and $V_2$ vary with a change in coupling reactance as a fraction of the nominal value in a typical scenario.
+
+However, it can be shown that for certain choices of desired system parameters, the same equations for $V_1$ and $V_2$ give a plot like the one shown in Figure \ref{fig:v1_v2_single_dcdc}. $V_1$ is almost equal to $V_{out}$ for a significant part of the range of possible $\Delta X_s$. This means that one of the dc-dc converters (in this case, the $+jX$ branch) is essentially inactive up to about 60\% of the maximum misalignment. In this region, only the dc-dc converter on the $-jX$ branch needs to be actively controlled to maintain both constant output power and near-resistive loading on the inverter; the dc-dc converter on the $+jX$ branch need only be run in pass-through. The exact conditions for which this mode of operation is possible will be presented in the full paper. This novel operation mode is the first significant contribution of this digest.
+
+\begin{figure}[!h]
+\centering
+\begin{minipage}{.47\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/v1_v2_typical_eps.eps}
+  \caption{Branch input voltages and branch duty cycles vs. misalignment, typical mode. Dashed line is $V_{out}$.}
+  \label{fig:v1_v2_typical}
+\end{minipage}%
+\begin{minipage}{.5\textwidth}
+  \centering
+  \includegraphics[width=0.95\linewidth]{figures/v1_v2_single_dcdc_eps.eps}
+  \caption{Branch input voltages and branch duty cycles vs. misalignment, single dc-dc converter mode. Dashed line is $V_{out}$.}
+  \label{fig:v1_v2_single_dcdc}
+\end{minipage}
+\vspace{-0.4cm}
+\end{figure}
+
+\section{Control and Simulation of the Single DC-DC Converter Operation Mode}
+\label{sec:mod_ctrl_sim}
+
+\begin{figure}[t]
+\vspace{-0.4 cm}
+\centering
+\begin{minipage}{.45\textwidth}
+  \centering
+  \includegraphics[width=0.95\linewidth]{figures/block_diagram_eps.eps}
+  \caption{Block diagram of the PI control loop. $p_{out}(\vec{x})$ is given by Eqn. \ref{eqn:pout}. $D$ contains the nominal duty of the buck converter.}
+  \label{fig:block_diagram}
+\end{minipage}
+\begin{minipage}{.5\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/sim_results_eps.eps}
+  \caption{Closed-loop simulation results of the single dc-dc converter operating mode. Inverter maintains near-resistive loading throughout a change in coupling reactance $\Delta X_s$.}
+  \label{fig:sim_results}
+\end{minipage}%
+\vspace{-0.4cm}
+\end{figure}
+
+\begin{figure*}[!b]
+	\centering
+	\includegraphics[width=0.8\textwidth]{figures/setup_annotate_eps.eps}
+	\caption{Annotated photograph of the hardware prototype. A load resistor $R$ is used in place of a battery.}
+	\label{fig:hardware_prototype}
+	\vspace{-0.45cm}
+\end{figure*}
+
+In this section, a simple PI controller is developed for controlling the AVR-equipped cpaacitive WPT system described in Section \ref{sec:system}. The state-space model of the circuit presented in \cite{2025_Liao_COMPEL} apply directly, as the circuit topology is identical. When the system is designed such that single-converter operation is possible, designing a control loop to drive $p_{out}$ to $P_{out}$ will automatically drive $z_s$ to $Z_s$. The reverse is also true: designing a control loop to drive $z_s$ to $Z_s$ will also automatically drive $p_{out}$ to $P_{out}$. Since $z_s$ is significantly more computationally expensive than $p_{out}$, a control loop that drives $p_{out}$ to $P_{out}$ is selected.
+
+A PI controller is designed with the process variable being $p_{out}$ and the control variable being the duty cycle of the DC-DC converter on the $-jX$ branch of the circuit. Figure \ref{fig:block_diagram} shows the complete block diagram of the system under closed-loop control.
+
+A model is built in Simulink and PLECS to validate the proposed topology and controller for a 6.78 MHz, 12-kW system with $V_{in} = V_{out} = 400$ V. Figure \ref{fig:sim_results} shows the steady-state inverter output waveforms with the controller active at two values of coupling reactance $X_s$: the nominal value $\Delta X_s = 0$, and an intermediate value $\Delta X_s / X_s = 0.3$. Note that the inverter maintains near-resistive loading, demonstrating that the output power and input impedance are nearly identical in both cases. The PI controller and simulation validation of the proposed operation mode comprise the second significant contribution of this digest.
+
+\section{Hardware Prototype and Experimental Results}
+\label{sec:hardware}
+
+The proposed mode of operation and controller are validated on a prototype 6.78 MHz, 12-kW AVR-equipped scalable capacitive WPT system. To achieve this power level, three 4-kW-rated full-bridge inverters and three half-bridge rectifiers in each AVR branch are paralleled. Figure \ref{fig:hardware_prototype} shows the hardware prototype and experimental setup with annotations labeling important components. The system has been tested at a lower power level of 400 W, and output voltage of 80 V. Figure \ref{fig:static_data} shows open-loop experimental data comparing the system with and without the AVR rectifier. Note that the system holds $p_{out}$ steady as misalignment is varied, and that only one dc-dc converter is used. Figure \ref{fig:control_waveforms} shows the steady-state inverter waveforms at around 40\% misalignment with the AVR control loop activated; note that the inverter still achieves soft-switching. Figure \ref{fig:control_waveforms} also shows the transients in the AVR rectifier when the controller is engaged; note that all quantities converge to their new, correct values. Full-power, high-efficiency results at 12 kW, along with an exhaustive list of important components will be shown in the full paper. The hardware and experimental validation of the proposed topology and controller are the third significant contribution of this digest.
+
+\begin{figure}[!h]
+\vspace{0.3cm}
+\centering
+\begin{minipage}{0.5\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{figures/static_testing_data_eps.eps}
+	\caption{Open-loop experimental results. Top: comparison of system efficiency and output power with and without the AVR rectifier. Bottom: dc-dc converter duty cycles; note that Dpbst (converter on $+jX$ branch) is in pass-through until about 60\% of $\Delta X_{s,max}$.}
+  \label{fig:static_data}
+\end{minipage}%
+\hspace{0.5cm}
+\begin{minipage}{0.45\textwidth}
+	\vspace{-0.4cm}
+  \centering
+  \includegraphics[width=0.8\linewidth]{figures/hardware_waveforms_annotated_eps.eps}
+  \caption{Closed-loop experimental results. Top: inverter switch node voltages and inverter output current. Bottom: controller activation transient showing $i_{+jX}$, $i_{-jX}$, and $v_{out}$ trajectories.}
+  \label{fig:control_waveforms}
+\end{minipage}
+\vspace{-0.4cm}
+\end{figure}
+
+\vspace{-0.25cm}
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+\vspace{-0.25cm}
+
+This digest presents a novel mode of operation for an AVR-equipped dynamic capacitive WPT system which allows it to fully compensate for changing coupling capacitance using only one dc-dc converter. A simple PI controller is proposed to automatically perform this compensation. The controller and mode of operation are validated in simulation. Finally, the proposed controller and mode of operation are validated on a 6.78-MHz, 12-kW AVR-equipped scalable capacitive WPT system.
+
+\newpage
+
+\footnotesize
+\begin{spacing}{1.0}
+\bibliographystyle{ieeetr}
+\bibliography{refs}
+\end{spacing}
+
+\end{document}
