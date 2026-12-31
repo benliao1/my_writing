@@ -1,0 +1,89 @@
+\begin{thebibliography}{10}
+
+\bibitem{2015_Miller_Journal}
+J.~M. Miller, P.~Jones, J.-M. Li, and O.~C. Onar, ``Ornl experience and
+  challenges facing dynamic wireless power charging of ev's,'' {\em IEEE
+  Circuits and Systems Magazine}, vol.~15, no.~2, pp.~40--53, 2015.
+
+\bibitem{2018_Regensburger_COMPEL}
+B.~Regensburger, A.~Kumar, S.~Sinha, and K.~Afridi, ``High-performance
+  13.56-mhz large air-gap capacitive wireless power transfer system for
+  electric vehicle charging,'' in {\em 2018 IEEE 19th Workshop on Control and
+  Modeling for Power Electronics (COMPEL)}, pp.~1--4, 2018.
+
+\bibitem{2013_Covic_Journal}
+G.~A. Covic and J.~T. Boys, ``Modern trends in inductive power transfer for
+  transportation applications,'' {\em IEEE Journal of Emerging and Selected
+  Topics in Power Electronics}, vol.~1, no.~1, pp.~28--41, 2013.
+
+\bibitem{2025_Etta_APEC}
+D.~Etta, M.~A. Dominguez, S.~Maji, S.~S. Rashid, and K.~K. Afridi, ``A 10.4-kw
+  high-power-transfer-density multi-mhz capacitive wireless power transfer
+  system for ev charging utilizing stacked-inverter stacked-rectifier
+  architecture,'' in {\em 2025 IEEE Applied Power Electronics Conference and
+  Exposition (APEC)}, pp.~1640--1645, 2025.
+
+\bibitem{2011_Budhia_Journal}
+M.~Budhia, G.~A. Covic, and J.~T. Boys, ``Design and optimization of circular
+  magnetic structures for lumped inductive power transfer systems,'' {\em IEEE
+  Transactions on Power Electronics}, vol.~26, no.~11, pp.~3096--3108, 2011.
+
+\bibitem{2024_Guo_Journal}
+D.~Guo, Y.~Su, H.~Yin, H.~Lan, and D.~Li, ``Self-adaptive resonance technology
+  for wireless power transfer systems to eliminate impedance mismatches,'' {\em
+  IEEE Transactions on Power Electronics}, vol.~39, no.~8, pp.~10482--10495,
+  2024.
+
+\bibitem{2021_Shui_Journal}
+H.~Shui, D.~Yu, S.~Yu, H.~H.~C. Iu, T.~Fernando, and H.~Cheng, ``An autonomous
+  impedance adaptation strategy for wireless power transfer system using
+  phase-controlled switched capacitors,'' {\em IEEE Journal of Emerging and
+  Selected Topics in Power Electronics}, vol.~9, no.~2, pp.~2303--2316, 2021.
+
+\bibitem{2014_Lim_Journal}
+Y.~Lim, H.~Tang, S.~Lim, and J.~Park, ``An adaptive impedance-matching network
+  based on a novel capacitor matrix for wireless power transfer,'' {\em IEEE
+  Transactions on Power Electronics}, vol.~29, no.~8, pp.~4403--4413, 2014.
+
+\bibitem{2013_Beh_Journal}
+T.~C. Beh, M.~Kato, T.~Imura, S.~Oh, and Y.~Hori, ``Automated impedance
+  matching system for robust wireless power transfer via magnetic resonance
+  coupling,'' {\em IEEE Transactions on Industrial Electronics}, vol.~60,
+  no.~9, pp.~3689--3698, 2013.
+
+\bibitem{2019_Choi_Journal}
+J.~Choi, J.~Xu, R.~Makhoul, and J.~M.~R. Davila, ``Implementing an impedance
+  compression network to compensate for misalignments in a wireless power
+  transfer system,'' {\em IEEE Transactions on Power Electronics}, vol.~34,
+  no.~5, pp.~4173--4184, 2019.
+
+\bibitem{2017_Kamineni_Journal}
+A.~Kamineni, M.~J. Neath, G.~A. Covic, and J.~T. Boys, ``A mistuning-tolerant
+  and controllable power supply for roadway wireless power systems,'' {\em IEEE
+  Transactions on Power Electronics}, vol.~32, no.~9, pp.~6689--6699, 2017.
+
+\bibitem{2019_Sinha_Journal}
+S.~Sinha, A.~Kumar, B.~Regensburger, and K.~K. Afridi, ``Active variable
+  reactance rectifier—a new approach to compensating for coupling variations
+  in wireless power transfer systems,'' {\em IEEE Journal of Emerging and
+  Selected Topics in Power Electronics}, vol.~8, no.~3, pp.~2022--2040, 2020.
+
+\bibitem{2025_Liao_COMPEL}
+B.~Liao, S.~Lin, D.~Etta, and K.~K. Afridi, ``A full state feedback controller
+  for dynamic capacitive wireless power transfer systems,'' in {\em 2025 IEEE
+  26th Workshop on Control and Modeling for Power Electronics (COMPEL)},
+  pp.~1--6, 2025.
+
+\bibitem{2026_Liao_APEC}
+B.~Liao, D.~Etta, and K.~K. Afridi, ``A scalable dynamic capacitive wireless
+  power transfer system architecture,'' in {\em 2026 IEEE Applied Power
+  Electronics Conference and Exposition (APEC)}, pp.~1410--1415, 2026.
+
+\bibitem{2026_Bhat_APEC}
+A.~M. Bhat, A.~Dixit, and S.~Sinha, ``A 6.78-mhz kw-level 15-cm air-gap
+  misalignment-tolerant capacitive wireless power transfer system for ev
+  charging employing roadway-vehicle dc-dc converters,'' in {\em 2026 IEEE
+  Applied Power Electronics Conference and Exposition (APEC)}, pp.~1404--1409,
+  2026.
+
+\end{thebibliography}

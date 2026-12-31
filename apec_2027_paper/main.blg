@@ -1,0 +1,57 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Reallocating 'name_of_file' (item size: 1) to 7 items.
+The style file: ieeetr.bst
+Reallocating 'name_of_file' (item size: 1) to 5 items.
+Database file #1: refs.bib
+Repeated entry---line 177 of file refs.bib
+ :   @article{2014_Lim_Journal
+ :                            ,
+I'm skipping whatever remains of this entry
+Repeated entry---line 232 of file refs.bib
+ :   @article{2015_Miller_Journal
+ :                               ,
+I'm skipping whatever remains of this entry
+You've used 15 entries,
+            1876 wiz_defined-function locations,
+            582 strings with 7284 characters,
+and the built_in function-call counts, 5542 in all, are:
+= -- 545
+> -- 210
+< -- 0
++ -- 75
+- -- 60
+* -- 403
+:= -- 741
+add.period$ -- 15
+call.type$ -- 15
+change.case$ -- 15
+chr.to.int$ -- 0
+cite$ -- 15
+duplicate$ -- 287
+empty$ -- 504
+format.name$ -- 60
+if$ -- 1391
+int.to.chr$ -- 0
+int.to.str$ -- 15
+missing$ -- 15
+newline$ -- 48
+num.names$ -- 15
+pop$ -- 45
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 233
+stack$ -- 0
+substring$ -- 468
+swap$ -- 147
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 0
+while$ -- 45
+width$ -- 17
+write$ -- 157
+(There were 2 error messages)
